@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "Sorry I'm late — my alarm and I had a disagreement, and it won by staying silent."
+LINE = "Sorry I'm late: my GPS said 'recalculating' so many times I thought it was my manager giving feedback."
 
 
 def main() -> None:
